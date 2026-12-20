@@ -1,0 +1,1009 @@
+{
+  "as_of": "2026-03-31",
+  "contracts": [
+    {
+      "id": "C-000",
+      "currency": "EUR",
+      "transaction_price": "2924",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "2924",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-001",
+      "currency": "EUR",
+      "transaction_price": "1509",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "1509",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-002",
+      "currency": "EUR",
+      "transaction_price": "5606",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "5606",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-003",
+      "currency": "EUR",
+      "transaction_price": "5112",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "5112",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-004",
+      "currency": "EUR",
+      "transaction_price": "4757",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "4757",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-005",
+      "currency": "EUR",
+      "transaction_price": "3386",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "3386",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-006",
+      "currency": "EUR",
+      "transaction_price": "2779",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "2779",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-007",
+      "currency": "EUR",
+      "transaction_price": "2524",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "2524",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-008",
+      "currency": "EUR",
+      "transaction_price": "8012",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "8012",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-009",
+      "currency": "EUR",
+      "transaction_price": "1620",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "1620",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-010",
+      "currency": "EUR",
+      "transaction_price": "1588",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "1588",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-011",
+      "currency": "EUR",
+      "transaction_price": "2635",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "2635",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-012",
+      "currency": "EUR",
+      "transaction_price": "4682",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "4682",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-013",
+      "currency": "EUR",
+      "transaction_price": "4911",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "4911",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-014",
+      "currency": "EUR",
+      "transaction_price": "9379",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "9379",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-015",
+      "currency": "EUR",
+      "transaction_price": "1534",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "1534",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-016",
+      "currency": "EUR",
+      "transaction_price": "4357",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "4357",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-017",
+      "currency": "EUR",
+      "transaction_price": "7973",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "7973",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-018",
+      "currency": "EUR",
+      "transaction_price": "4711",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "4711",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-019",
+      "currency": "EUR",
+      "transaction_price": "8459",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "8459",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-020",
+      "currency": "EUR",
+      "transaction_price": "5657",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "5657",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-021",
+      "currency": "EUR",
+      "transaction_price": "1206",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "1206",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-022",
+      "currency": "EUR",
+      "transaction_price": "3715",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "3715",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-023",
+      "currency": "EUR",
+      "transaction_price": "8024",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "8024",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-024",
+      "currency": "EUR",
+      "transaction_price": "6674",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "6674",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-025",
+      "currency": "EUR",
+      "transaction_price": "5652",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "5652",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-026",
+      "currency": "EUR",
+      "transaction_price": "3647",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "3647",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-027",
+      "currency": "EUR",
+      "transaction_price": "4627",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "4627",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-028",
+      "currency": "EUR",
+      "transaction_price": "6614",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "6614",
+          "progress": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "C-029",
+      "currency": "EUR",
+      "transaction_price": "2774",
+      "obligations": [
+        {
+          "id": "service",
+          "standalone_price": "2774",
+          "progress": "0.5"
+        }
+      ]
+    }
+  ],
+  "postings": [
+    {
+      "id": "P-0",
+      "contract_id": "C-000",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "1462.0",
+      "source_ref": "ERP-0"
+    },
+    {
+      "id": "P-1",
+      "contract_id": "C-001",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "754.5",
+      "source_ref": "ERP-1"
+    },
+    {
+      "id": "P-2",
+      "contract_id": "C-002",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "2803.0",
+      "source_ref": "ERP-2"
+    },
+    {
+      "id": "P-3",
+      "contract_id": "C-003",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "4600.8",
+      "source_ref": "ERP-3"
+    },
+    {
+      "id": "P-4",
+      "contract_id": "C-004",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "2378.5",
+      "source_ref": "ERP-4"
+    },
+    {
+      "id": "P-5",
+      "contract_id": "C-005",
+      "obligation_id": "service",
+      "date": "2026-04-02",
+      "amount": "1693.0",
+      "source_ref": "ERP-5"
+    },
+    {
+      "id": "P-6",
+      "contract_id": "C-006",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "1389.5",
+      "source_ref": "ERP-6"
+    },
+    {
+      "id": "P-7",
+      "contract_id": "C-007",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "1262.0",
+      "source_ref": "ERP-7"
+    },
+    {
+      "id": "P-duplicate",
+      "contract_id": "C-007",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "1262.0",
+      "source_ref": "ERP-7"
+    },
+    {
+      "id": "P-8",
+      "contract_id": "C-008",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "4006.0",
+      "source_ref": "ERP-8"
+    },
+    {
+      "id": "P-9",
+      "contract_id": "C-009",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "1458.0",
+      "source_ref": "ERP-9"
+    },
+    {
+      "id": "P-10",
+      "contract_id": "C-010",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "794.0",
+      "source_ref": "ERP-10"
+    },
+    {
+      "id": "P-11",
+      "contract_id": "C-011",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "1317.5",
+      "source_ref": "ERP-11"
+    },
+    {
+      "id": "P-12",
+      "contract_id": "C-012",
+      "obligation_id": "service",
+      "date": "2026-04-02",
+      "amount": "2341.0",
+      "source_ref": "ERP-12"
+    },
+    {
+      "id": "P-13",
+      "contract_id": "C-013",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "2455.5",
+      "source_ref": "ERP-13"
+    },
+    {
+      "id": "P-14",
+      "contract_id": "C-014",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "4689.5",
+      "source_ref": "ERP-14"
+    },
+    {
+      "id": "P-15",
+      "contract_id": "C-015",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "767.0",
+      "source_ref": "ERP-15"
+    },
+    {
+      "id": "P-16",
+      "contract_id": "C-016",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "2178.5",
+      "source_ref": "ERP-16"
+    },
+    {
+      "id": "P-17",
+      "contract_id": "C-017",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "3986.5",
+      "source_ref": "ERP-17"
+    },
+    {
+      "id": "P-18",
+      "contract_id": "C-018",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "2355.5",
+      "source_ref": "ERP-18"
+    },
+    {
+      "id": "P-19",
+      "contract_id": "C-019",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "4229.5",
+      "source_ref": "ERP-19"
+    },
+    {
+      "id": "P-20",
+      "contract_id": "C-020",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "2828.5",
+      "source_ref": "ERP-20"
+    },
+    {
+      "id": "P-21",
+      "contract_id": "C-021",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "603.0",
+      "source_ref": "ERP-21"
+    },
+    {
+      "id": "P-22",
+      "contract_id": "C-022",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "1857.5",
+      "source_ref": "ERP-22"
+    },
+    {
+      "id": "P-23",
+      "contract_id": "C-023",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "4012.0",
+      "source_ref": "ERP-23"
+    },
+    {
+      "id": "P-24",
+      "contract_id": "C-024",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "3337.0",
+      "source_ref": "ERP-24"
+    },
+    {
+      "id": "P-25",
+      "contract_id": "C-025",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "2826.0",
+      "source_ref": "ERP-25"
+    },
+    {
+      "id": "P-26",
+      "contract_id": "C-026",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "1823.5",
+      "source_ref": "ERP-26"
+    },
+    {
+      "id": "P-27",
+      "contract_id": "C-027",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "2313.5",
+      "source_ref": "ERP-27"
+    },
+    {
+      "id": "P-28",
+      "contract_id": "C-028",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "3307.0",
+      "source_ref": "ERP-28"
+    },
+    {
+      "id": "P-29",
+      "contract_id": "C-029",
+      "obligation_id": "service",
+      "date": "2026-03-31",
+      "amount": "1387.0",
+      "source_ref": "ERP-29"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "I-0",
+      "contract_id": "C-000",
+      "amount": "2924",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-1",
+      "contract_id": "C-001",
+      "amount": "1509",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-2",
+      "contract_id": "C-002",
+      "amount": "5606",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-3",
+      "contract_id": "C-003",
+      "amount": "5112",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-4",
+      "contract_id": "C-004",
+      "amount": "4757",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-5",
+      "contract_id": "C-005",
+      "amount": "3386",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-6",
+      "contract_id": "C-006",
+      "amount": "2779",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-7",
+      "contract_id": "C-007",
+      "amount": "2524",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-8",
+      "contract_id": "C-008",
+      "amount": "8012",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-9",
+      "contract_id": "C-009",
+      "amount": "1620",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-10",
+      "contract_id": "C-010",
+      "amount": "1588",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-11",
+      "contract_id": "C-011",
+      "amount": "2635",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-12",
+      "contract_id": "C-012",
+      "amount": "4682",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-13",
+      "contract_id": "C-013",
+      "amount": "4911",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-14",
+      "contract_id": "C-014",
+      "amount": "9379",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-15",
+      "contract_id": "C-015",
+      "amount": "1534",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-16",
+      "contract_id": "C-016",
+      "amount": "4357",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-17",
+      "contract_id": "C-017",
+      "amount": "7973",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-18",
+      "contract_id": "C-018",
+      "amount": "4711",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-19",
+      "contract_id": "C-019",
+      "amount": "8459",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-20",
+      "contract_id": "C-020",
+      "amount": "5657",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-21",
+      "contract_id": "C-021",
+      "amount": "1206",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-22",
+      "contract_id": "C-022",
+      "amount": "3715",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-23",
+      "contract_id": "C-023",
+      "amount": "8024",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-24",
+      "contract_id": "C-024",
+      "amount": "6674",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-25",
+      "contract_id": "C-025",
+      "amount": "5652",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-26",
+      "contract_id": "C-026",
+      "amount": "3647",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-27",
+      "contract_id": "C-027",
+      "amount": "4627",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-28",
+      "contract_id": "C-028",
+      "amount": "6614",
+      "currency": "EUR",
+      "settlement": "settled"
+    },
+    {
+      "id": "I-29",
+      "contract_id": "C-029",
+      "amount": "2774",
+      "currency": "EUR",
+      "settlement": "settled"
+    }
+  ],
+  "receipts": [
+    {
+      "id": "B-0",
+      "invoice_id": "I-0",
+      "amount": "2924",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-1",
+      "invoice_id": "I-1",
+      "amount": "1509",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-2",
+      "invoice_id": "I-2",
+      "amount": "5606",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-3",
+      "invoice_id": "I-3",
+      "amount": "5112",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-4",
+      "invoice_id": "I-4",
+      "amount": "4757",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-5",
+      "invoice_id": "I-5",
+      "amount": "3386",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-6",
+      "invoice_id": "I-6",
+      "amount": "2779",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-7",
+      "invoice_id": "I-7",
+      "amount": "2524",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-8",
+      "invoice_id": "I-8",
+      "amount": "8012",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-9",
+      "invoice_id": "I-9",
+      "amount": "1620",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-10",
+      "invoice_id": "I-10",
+      "amount": "1588",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-11",
+      "invoice_id": "I-11",
+      "amount": "2635",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-12",
+      "invoice_id": "I-12",
+      "amount": "4682",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-13",
+      "invoice_id": "I-13",
+      "amount": "4911",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-14",
+      "invoice_id": "I-14",
+      "amount": "9279",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-15",
+      "invoice_id": "I-15",
+      "amount": "1534",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-16",
+      "invoice_id": "I-16",
+      "amount": "4357",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-17",
+      "invoice_id": "I-17",
+      "amount": "7973",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-18",
+      "invoice_id": "I-18",
+      "amount": "4711",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-19",
+      "invoice_id": "I-19",
+      "amount": "8459",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-20",
+      "invoice_id": "I-20",
+      "amount": "5657",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-21",
+      "invoice_id": "I-21",
+      "amount": "1206",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-22",
+      "invoice_id": "I-22",
+      "amount": "3715",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-23",
+      "invoice_id": "I-23",
+      "amount": "8024",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-24",
+      "invoice_id": "I-24",
+      "amount": "6674",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-25",
+      "invoice_id": "I-25",
+      "amount": "5652",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-26",
+      "invoice_id": "I-26",
+      "amount": "3647",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-27",
+      "invoice_id": "I-27",
+      "amount": "4627",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-28",
+      "invoice_id": "I-28",
+      "amount": "6614",
+      "currency": "EUR"
+    },
+    {
+      "id": "B-29",
+      "invoice_id": "I-29",
+      "amount": "2774",
+      "currency": "EUR"
+    }
+  ]
+}
