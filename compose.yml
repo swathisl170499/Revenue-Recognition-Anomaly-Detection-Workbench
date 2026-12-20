@@ -1,0 +1,28 @@
+services:
+  api:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      WORKBENCH_DB: /data/workbench.sqlite
+      WORKBENCH_ENV: ${WORKBENCH_ENV:-development}
+      WORKBENCH_API_KEY: ${WORKBENCH_API_KEY:-}
+    volumes:
+      - workbench-data:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+  worker:
+    build: .
+    command: ["python", "-m", "app.worker"]
+    environment:
+      WORKBENCH_DB: /data/workbench.sqlite
+    volumes:
+      - workbench-data:/data
+    depends_on:
+      api:
+        condition: service_healthy
+volumes:
+  workbench-data:

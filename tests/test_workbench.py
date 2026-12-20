@@ -42,11 +42,13 @@ class WorkbenchTests(unittest.TestCase):
             run = client.post("/api/scenarios/mixed").json()
             rid = run["id"]
             self.assertEqual(client.post("/api/scenarios/mixed").json()["id"], rid)
-            case = run["cases"][0]["id"]
+            case = client.get(f"/api/runs/{rid}/cases?limit=1").json()["items"][0]["id"]
             self.assertEqual(client.get(f"/api/runs/{rid}/cases/{case}/evidence").status_code, 200)
             result = client.post(f"/api/runs/{rid}/reviews", json={"case_id":case,"decision":"investigate","note":"Check source"})
-            self.assertEqual(result.status_code, 200)
+            self.assertEqual(result.status_code, 201)
             self.assertEqual(client.get(f"/api/runs/{rid}").json()["reviews"][0]["note"], "Check source")
+            self.assertEqual(client.get(f"/api/runs/{rid}/cases?limit=2&flagged=true").json()["items"][0]["priority"], "high")
+            self.assertEqual(client.get(f"/api/runs/{rid}/cases?limit=201").status_code, 422)
             self.assertEqual(client.post(f"/api/runs/{rid}/reviews", json={"case_id":"missing","decision":"confirmed","note":"x"}).status_code, 404)
             self.assertEqual(client.post("/api/runs", json={}).status_code, 422)
             self.assertEqual(client.get("/api/runs/missing").status_code, 404)

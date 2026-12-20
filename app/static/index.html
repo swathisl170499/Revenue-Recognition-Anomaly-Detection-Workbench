@@ -5,11 +5,12 @@
 <p>Recognition controls · anomaly detection · accountant review</p></header>
 <main><section class="toolbar"><label>Scenario <select id="scenario"><option value="mixed">Mixed anomalies</option>
 <option value="clean">Clean ledger</option><option value="cutoff">Period cutoff</option></select></label>
+<label>API key <input id="key" type="password" autocomplete="off" placeholder="If required"></label>
 <button id="run">Run scenario</button><label class="upload">Upload JSON <input type="file" id="file" accept=".json,application/json"></label></section>
 <p id="status" role="status"></p>
 <section class="metrics" id="metrics"></section>
 <section class="workspace"><div class="panel"><h2>Control results</h2>
 <label><input type="checkbox" id="flagged" checked> Flagged only</label>
-<div id="cases"></div></div><div class="panel"><h2>Evidence & review</h2><div id="detail">Select a case to inspect its evidence.</div></div></section>
+<div id="cases"></div><nav aria-label="Case pages"><button id="previous">Previous</button> <span id="page"></span> <button id="next">Next</button></nav></div><div class="panel"><h2>Evidence & review</h2><div id="detail">Select a case to inspect its evidence.</div></div></section>
 <p class="foot">Synthetic demo data · Decisions are recorded for review. No ledger entries are posted.</p></main>
 <script src="/static/app.js"></script></body></html>

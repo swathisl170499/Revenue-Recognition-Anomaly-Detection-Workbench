@@ -59,11 +59,12 @@ class Batch(StrictModel):
         for records in (self.contracts, self.postings, self.invoices, self.receipts):
             if len({r.id for r in records}) != len(records):
                 raise ValueError("Duplicate record ID within entity")
+        if sum(len(c.obligations) for c in self.contracts) > 10000:
+            raise ValueError("A batch may contain at most 10000 obligations")
         contracts = {c.id: c for c in self.contracts}
+        obligation_ids = {c.id: {o.id for o in c.obligations} for c in self.contracts}
         for p in self.postings:
-            if p.contract_id not in contracts or p.obligation_id not in {
-                o.id for o in contracts[p.contract_id].obligations
-            }:
+            if p.contract_id not in contracts or p.obligation_id not in obligation_ids[p.contract_id]:
                 raise ValueError(f"Unknown posting reference: {p.id}")
         if any(i.contract_id not in contracts for i in self.invoices):
             raise ValueError("Unknown invoice contract")

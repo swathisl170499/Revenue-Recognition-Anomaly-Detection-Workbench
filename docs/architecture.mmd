@@ -1,0 +1,26 @@
+flowchart TB
+  subgraph Boundary["HTTP boundary"]
+    UI["Review dashboard"] --> API["FastAPI + key and size controls"]
+    ERP["Source batch"] --> API
+  end
+  subgraph Processing["Processing"]
+    API --> VALID["Typed validation"]
+    VALID --> SYNC["Synchronous run"]
+    VALID --> QUEUE["Durable job queue"]
+    QUEUE --> WORKER["Leased worker"]
+    SYNC --> CONTROL["Decimal accounting controls"]
+    WORKER --> CONTROL
+    CONTROL --> MODEL["Isolation Forest scoring"]
+    MODEL --> POLICY["Policy retrieval"]
+  end
+  subgraph Storage["Shared SQLite volume"]
+    RUNS["Runs and indexed cases"]
+    REVIEWS["Review history"]
+    JOBS["Jobs and leases"]
+  end
+  QUEUE <--> JOBS
+  WORKER <--> JOBS
+  POLICY --> RUNS
+  API <--> RUNS
+  API <--> REVIEWS
+  API --> LLM["Optional local LLM"]
